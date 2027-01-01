@@ -1,0 +1,55 @@
+{
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/suite_render_result.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifacts": {
+      "items": {
+        "$ref": "rendered_artifact.schema.json"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "platform": {
+      "pattern": "^[a-z][a-z0-9_]{0,31}$",
+      "type": "string"
+    },
+    "product_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "type": "string"
+    },
+    "rule_pack_id": {
+      "type": "string"
+    },
+    "rule_pack_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "seed": {
+      "maximum": 9223372036854775807,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "platform",
+    "product_id",
+    "rule_pack_id",
+    "rule_pack_version",
+    "seed",
+    "artifacts",
+    "warnings",
+    "schema_version"
+  ],
+  "title": "shopcard-forge SuiteRenderResult",
+  "type": "object"
+}

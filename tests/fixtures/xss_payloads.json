@@ -1,0 +1,14 @@
+{
+  "payloads": [
+    "</script><script>alert(1)</script>",
+    "<!--",
+    "-->",
+    "<img src=x onerror=alert(1)>",
+    "\\\"</script>",
+    "line sep end",
+    "&lt;script&gt;",
+    "<SCRIPT>alert(2)</SCRIPT>",
+    "</ScRiPt >",
+    "a\r\nb<c>&\"d"
+  ]
+}

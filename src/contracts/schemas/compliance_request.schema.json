@@ -1,0 +1,67 @@
+{
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/compliance_request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "keywords": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "lock_length": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "maximum": 2000,
+      "minimum": 0
+    },
+    "manifest": {
+      "anyOf": [
+        {
+          "$ref": "suite_render_result.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pack": {
+      "$ref": "rule_pack.schema.json"
+    },
+    "pass_threshold": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "selling_points": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 1000,
+      "minLength": 0,
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "pack"
+  ],
+  "title": "shopcard-forge ComplianceRequest",
+  "type": "object"
+}

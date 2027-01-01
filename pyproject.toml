@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shopcard-forge"
+version = "0.1.0"
+description = "Deterministic offline e-commerce main image, color matrix, SKU comparison, and compliance toolkit."
+readme = {text = "shopcard-forge: deterministic offline e-commerce card generator.", content-type = "text/plain"}
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "hetun925"}]
+keywords = ["ecommerce", "offline", "pillow", "compliance", "deterministic"]
+dependencies = ["Pillow>=9.1"]
+
+[project.urls]
+Homepage = "https://github.com/hetun925/shopcard-forge"
+Repository = "https://github.com/hetun925/shopcard-forge"
+
+[project.scripts]
+shopcard-forge = "src.cli:main"
+shopcard-package-validator = "tools.package_validator.api:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "tools*"]
+namespaces = false

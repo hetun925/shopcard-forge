@@ -1,0 +1,224 @@
+{
+  "$defs": {
+    "Rect": {
+      "additionalProperties": false,
+      "properties": {
+        "height": {
+          "type": "integer"
+        },
+        "width": {
+          "type": "integer"
+        },
+        "x": {
+          "type": "integer"
+        },
+        "y": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "type": "object"
+    },
+    "TextBoxLayout": {
+      "additionalProperties": false,
+      "properties": {
+        "bg_hex": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        },
+        "box": {
+          "$ref": "#/$defs/Rect"
+        },
+        "contrast_ratio": {
+          "maximum": 21.0,
+          "minimum": 1.0,
+          "type": "number"
+        },
+        "element_id": {
+          "pattern": "^[A-Za-z0-9_.-]{1,64}$",
+          "type": "string"
+        },
+        "fg_hex": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        },
+        "fit_status": {
+          "enum": [
+            "exact",
+            "wrapped",
+            "shrunk",
+            "overflow"
+          ],
+          "type": "string"
+        },
+        "font_size_px": {
+          "maximum": 600,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "ink_box": {
+          "$ref": "#/$defs/Rect"
+        },
+        "is_large_text": {
+          "type": "boolean"
+        },
+        "line_height_px": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "lines": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "overflow_px": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "role": {
+          "maxLength": 40,
+          "minLength": 1,
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "wcag_pass": {
+          "type": "boolean"
+        },
+        "within_safe_area": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "element_id",
+        "role",
+        "text",
+        "lines",
+        "box",
+        "ink_box",
+        "font_size_px",
+        "line_height_px",
+        "fit_status",
+        "overflow_px",
+        "fg_hex",
+        "bg_hex",
+        "contrast_ratio",
+        "is_large_text",
+        "wcag_pass",
+        "within_safe_area"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/rendered_artifact.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifact_id": {
+      "maxLength": 64,
+      "minLength": 1,
+      "type": "string"
+    },
+    "height": {
+      "maximum": 16384,
+      "minimum": 64,
+      "type": "integer"
+    },
+    "kind": {
+      "enum": [
+        "selling_point",
+        "color_matrix",
+        "sku_compare",
+        "geometric_demo"
+      ],
+      "type": "string"
+    },
+    "png_rel_path": {
+      "minLength": 1,
+      "pattern": "^images/[A-Za-z0-9_-]+\\.png$",
+      "type": "string"
+    },
+    "ratio": {
+      "enum": [
+        "1:1",
+        "3:4"
+      ],
+      "type": "string"
+    },
+    "safe_area_px": {
+      "$ref": "#/$defs/Rect"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "sha256_png": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "sha256_svg": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "svg_rel_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "pattern": "^images/[A-Za-z0-9_-]+\\.svg$"
+    },
+    "text_boxes": {
+      "items": {
+        "$ref": "#/$defs/TextBoxLayout"
+      },
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "width": {
+      "maximum": 16384,
+      "minimum": 64,
+      "type": "integer"
+    }
+  },
+  "required": [
+    "artifact_id",
+    "kind",
+    "ratio",
+    "width",
+    "height",
+    "png_rel_path",
+    "sha256_png",
+    "safe_area_px",
+    "svg_rel_path",
+    "sha256_svg",
+    "text_boxes",
+    "warnings",
+    "schema_version"
+  ],
+  "title": "shopcard-forge RenderedArtifact",
+  "type": "object"
+}

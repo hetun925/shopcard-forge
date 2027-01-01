@@ -1,0 +1,42 @@
+{
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/render_options.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "color_columns": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "maximum": 16,
+      "minimum": 1
+    },
+    "emit_svg": {
+      "type": "boolean"
+    },
+    "scale": {
+      "maximum": 2.0,
+      "minimum": 0.25,
+      "type": "number"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "seed": {
+      "maximum": 9223372036854775807,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "strict_fonts": {
+      "type": "boolean"
+    }
+  },
+  "required": [],
+  "title": "shopcard-forge RenderOptions",
+  "type": "object"
+}

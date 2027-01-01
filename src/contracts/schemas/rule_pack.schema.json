@@ -1,0 +1,281 @@
+{
+  "$defs": {
+    "BannedTermRule": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "extreme",
+            "efficacy",
+            "inducement",
+            "diversion",
+            "platform"
+          ],
+          "type": "string"
+        },
+        "match_mode": {
+          "enum": [
+            "substring",
+            "word_boundary"
+          ],
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "replacements": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 8,
+          "type": "array"
+        },
+        "severity": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "type": "string"
+        },
+        "term": {
+          "maxLength": 80,
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "term",
+        "category"
+      ],
+      "type": "object"
+    },
+    "CanvasPreset": {
+      "additionalProperties": false,
+      "properties": {
+        "height": {
+          "maximum": 8192,
+          "minimum": 64,
+          "type": "integer"
+        },
+        "ratio": {
+          "enum": [
+            "1:1",
+            "3:4"
+          ],
+          "type": "string"
+        },
+        "width": {
+          "maximum": 8192,
+          "minimum": 64,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "ratio",
+        "width",
+        "height"
+      ],
+      "type": "object"
+    },
+    "KeywordPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "max_density_ratio": {
+          "maximum": 1.0,
+          "minimum": 0.001,
+          "type": "number"
+        },
+        "max_repeat_count": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "min_coverage_ratio": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "LayoutPolicy": {
+      "additionalProperties": false,
+      "properties": {
+        "max_badges": {
+          "maximum": 8,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "max_title_lines": {
+          "maximum": 8,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "min_body_contrast": {
+          "type": "number"
+        },
+        "min_large_contrast": {
+          "type": "number"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "SafeAreaRatios": {
+      "additionalProperties": false,
+      "properties": {
+        "bottom": {
+          "maximum": 0.45,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "left": {
+          "maximum": 0.45,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "right": {
+          "maximum": 0.45,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "top": {
+          "maximum": 0.45,
+          "minimum": 0.0,
+          "type": "number"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "TitleLimits": {
+      "additionalProperties": false,
+      "properties": {
+        "byte_encoding": {
+          "enum": [
+            "utf-8",
+            "gbk"
+          ],
+          "type": "string"
+        },
+        "count_mode": {
+          "enum": [
+            "codepoint",
+            "utf16_unit"
+          ],
+          "type": "string"
+        },
+        "max_bytes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "minimum": 1
+        },
+        "max_chars": {
+          "maximum": 2000,
+          "minimum": 1,
+          "type": "integer"
+        },
+        "min_chars": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "min_chars",
+        "max_chars"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/rule_pack.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "banned_terms": {
+      "items": {
+        "$ref": "#/$defs/BannedTermRule"
+      },
+      "type": "array"
+    },
+    "canvas_presets": {
+      "items": {
+        "$ref": "#/$defs/CanvasPreset"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    },
+    "display_name_en": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "display_name_zh": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "keyword_policy": {
+      "$ref": "#/$defs/KeywordPolicy"
+    },
+    "language": {
+      "enum": [
+        "zh-CN",
+        "en-US"
+      ],
+      "type": "string"
+    },
+    "layout_policy": {
+      "$ref": "#/$defs/LayoutPolicy"
+    },
+    "pack_id": {
+      "pattern": "^[a-z0-9][a-z0-9-]{1,63}$",
+      "type": "string"
+    },
+    "platform_id": {
+      "pattern": "^[a-z][a-z0-9_]{0,31}$",
+      "type": "string"
+    },
+    "safe_area_1x1": {
+      "$ref": "#/$defs/SafeAreaRatios"
+    },
+    "safe_area_3x4": {
+      "$ref": "#/$defs/SafeAreaRatios"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "source_note": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "title_limits": {
+      "$ref": "#/$defs/TitleLimits"
+    },
+    "version": {
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "platform_id",
+    "pack_id",
+    "version",
+    "display_name_zh",
+    "display_name_en",
+    "language",
+    "title_limits",
+    "safe_area_1x1",
+    "safe_area_3x4",
+    "canvas_presets",
+    "source_note"
+  ],
+  "title": "shopcard-forge RulePack",
+  "type": "object"
+}

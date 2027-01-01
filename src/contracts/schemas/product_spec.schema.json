@@ -1,0 +1,192 @@
+{
+  "$defs": {
+    "AttributeKV": {
+      "additionalProperties": false,
+      "properties": {
+        "key": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string"
+        },
+        "value": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "key",
+        "value"
+      ],
+      "type": "object"
+    },
+    "ColorVariant": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "pattern": "^[A-Za-z0-9_-]{1,16}$",
+          "type": "string"
+        },
+        "hex_color": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 60,
+          "minLength": 1,
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "name",
+        "hex_color"
+      ],
+      "type": "object"
+    },
+    "DemoArtStyle": {
+      "additionalProperties": false,
+      "properties": {
+        "accent_hex": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        },
+        "motif": {
+          "enum": [
+            "orb",
+            "arch",
+            "stack",
+            "wave"
+          ],
+          "type": "string"
+        },
+        "primary_hex": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        },
+        "secondary_hex": {
+          "pattern": "^#(?:[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})$",
+          "type": "string"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "SkuItem": {
+      "additionalProperties": false,
+      "properties": {
+        "attributes": {
+          "items": {
+            "$ref": "#/$defs/AttributeKV"
+          },
+          "type": "array"
+        },
+        "badge": {
+          "type": "string"
+        },
+        "label": {
+          "maxLength": 80,
+          "minLength": 1,
+          "type": "string"
+        },
+        "price_text": {
+          "type": "string"
+        },
+        "sku_id": {
+          "pattern": "^[A-Za-z0-9_-]{1,64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sku_id",
+        "label"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/product_spec.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "badge_text": {
+      "type": "string"
+    },
+    "category_label": {
+      "type": "string"
+    },
+    "colors": {
+      "items": {
+        "$ref": "#/$defs/ColorVariant"
+      },
+      "maxItems": 64,
+      "type": "array"
+    },
+    "demo_art": {
+      "$ref": "#/$defs/DemoArtStyle"
+    },
+    "image_rel_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "keywords": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 32,
+      "type": "array"
+    },
+    "price_text": {
+      "type": "string"
+    },
+    "product_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,64}$",
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "selling_points": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 6,
+      "type": "array"
+    },
+    "skus": {
+      "items": {
+        "$ref": "#/$defs/SkuItem"
+      },
+      "maxItems": 24,
+      "type": "array"
+    },
+    "spec_columns": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 16,
+      "type": "array"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "title": {
+      "maxLength": 500,
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "product_id",
+    "title"
+  ],
+  "title": "shopcard-forge ProductSpec",
+  "type": "object"
+}

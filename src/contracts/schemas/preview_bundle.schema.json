@@ -1,0 +1,76 @@
+{
+  "$defs": {
+    "EmbeddedAsset": {
+      "additionalProperties": false,
+      "properties": {
+        "artifact_id": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string"
+        },
+        "data_base64": {
+          "minLength": 4,
+          "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+          "type": "string"
+        },
+        "mime_type": {
+          "const": "image/png",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "artifact_id",
+        "mime_type",
+        "data_base64",
+        "sha256"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/preview_bundle.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "assets": {
+      "items": {
+        "$ref": "#/$defs/EmbeddedAsset"
+      },
+      "type": "array"
+    },
+    "manifest": {
+      "$ref": "suite_render_result.schema.json"
+    },
+    "page_title": {
+      "maxLength": 120,
+      "minLength": 1,
+      "type": "string"
+    },
+    "report": {
+      "anyOf": [
+        {
+          "$ref": "compliance_report.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    }
+  },
+  "required": [
+    "page_title",
+    "manifest",
+    "report",
+    "assets",
+    "schema_version"
+  ],
+  "title": "shopcard-forge PreviewBundle",
+  "type": "object"
+}

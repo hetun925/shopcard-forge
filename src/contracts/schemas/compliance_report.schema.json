@@ -1,0 +1,365 @@
+{
+  "$defs": {
+    "ComplianceIssue": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "enum": [
+            "title",
+            "banned",
+            "keyword",
+            "overflow",
+            "contrast",
+            "safe_area"
+          ],
+          "type": "string"
+        },
+        "code": {
+          "maxLength": 64,
+          "minLength": 1,
+          "type": "string"
+        },
+        "deduction": {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "field": {
+          "maxLength": 80,
+          "minLength": 1,
+          "type": "string"
+        },
+        "message_en": {
+          "maxLength": 500,
+          "minLength": 1,
+          "type": "string"
+        },
+        "message_zh": {
+          "maxLength": 500,
+          "minLength": 1,
+          "type": "string"
+        },
+        "related_artifact_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "related_element_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "type": "string"
+        },
+        "spans": {
+          "items": {
+            "$ref": "#/$defs/TextSpan"
+          },
+          "type": "array"
+        },
+        "suggestions": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "code",
+        "category",
+        "severity",
+        "field",
+        "message_zh",
+        "message_en",
+        "deduction"
+      ],
+      "type": "object"
+    },
+    "KeywordCount": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "keyword": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "keyword",
+        "count"
+      ],
+      "type": "object"
+    },
+    "KeywordReport": {
+      "additionalProperties": false,
+      "properties": {
+        "counts": {
+          "items": {
+            "$ref": "#/$defs/KeywordCount"
+          },
+          "type": "array"
+        },
+        "coverage_ratio": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        "covered_keywords": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "keyword_score": {
+          "maximum": 100,
+          "minimum": 0,
+          "type": "integer"
+        },
+        "max_single_count": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "missing_keywords": {
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "total_keywords": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "total_keywords",
+        "counts",
+        "covered_keywords",
+        "missing_keywords",
+        "coverage_ratio",
+        "max_single_count",
+        "keyword_score"
+      ],
+      "type": "object"
+    },
+    "TextSpan": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "start": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "type": "object"
+    },
+    "TitleCheckResult": {
+      "additionalProperties": false,
+      "properties": {
+        "byte_ok": {
+          "type": "boolean"
+        },
+        "char_ok": {
+          "type": "boolean"
+        },
+        "lock_length": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lock_ok": {
+          "type": "boolean"
+        },
+        "max_bytes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "max_chars": {
+          "type": "integer"
+        },
+        "metrics": {
+          "$ref": "#/$defs/TitleMetrics"
+        },
+        "min_chars": {
+          "type": "integer"
+        },
+        "passed": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "metrics",
+        "min_chars",
+        "max_chars",
+        "max_bytes",
+        "char_ok",
+        "byte_ok",
+        "lock_length",
+        "lock_ok",
+        "passed"
+      ],
+      "type": "object"
+    },
+    "TitleMetrics": {
+      "additionalProperties": false,
+      "properties": {
+        "byte_count": {
+          "type": "integer"
+        },
+        "byte_encoding": {
+          "enum": [
+            "utf-8",
+            "gbk"
+          ],
+          "type": "string"
+        },
+        "codepoint_count": {
+          "type": "integer"
+        },
+        "comparable_count": {
+          "type": "integer"
+        },
+        "count_mode": {
+          "enum": [
+            "codepoint",
+            "utf16_unit"
+          ],
+          "type": "string"
+        },
+        "utf16_units": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "codepoint_count",
+        "utf16_units",
+        "byte_count",
+        "byte_encoding",
+        "count_mode",
+        "comparable_count"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/compliance_report.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "grade": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "type": "string"
+    },
+    "issues": {
+      "items": {
+        "$ref": "#/$defs/ComplianceIssue"
+      },
+      "type": "array"
+    },
+    "keyword_report": {
+      "$ref": "#/$defs/KeywordReport"
+    },
+    "pass_threshold": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "passed": {
+      "type": "boolean"
+    },
+    "platform": {
+      "pattern": "^[a-z][a-z0-9_]{0,31}$",
+      "type": "string"
+    },
+    "rule_pack_id": {
+      "type": "string"
+    },
+    "rule_pack_version": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "score": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "scoring_policy_version": {
+      "const": "1.0.0",
+      "type": "string"
+    },
+    "suggested_title": {
+      "type": "string"
+    },
+    "title_check": {
+      "$ref": "#/$defs/TitleCheckResult"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "platform",
+    "rule_pack_id",
+    "rule_pack_version",
+    "score",
+    "grade",
+    "passed",
+    "pass_threshold",
+    "title_check",
+    "keyword_report",
+    "issues",
+    "suggested_title",
+    "warnings",
+    "scoring_policy_version",
+    "schema_version"
+  ],
+  "title": "shopcard-forge ComplianceReport",
+  "type": "object"
+}

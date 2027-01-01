@@ -1,0 +1,48 @@
+{
+  "$id": "https://github.com/hetun925/shopcard-forge/schemas/v1/suite_render_request.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "aspects": {
+      "items": {
+        "enum": [
+          "1:1",
+          "3:4"
+        ],
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "kinds": {
+      "items": {
+        "enum": [
+          "selling_point",
+          "color_matrix",
+          "sku_compare",
+          "geometric_demo"
+        ],
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "options": {
+      "$ref": "render_options.schema.json"
+    },
+    "product": {
+      "$ref": "product_spec.schema.json"
+    },
+    "rule_pack": {
+      "$ref": "rule_pack.schema.json"
+    },
+    "schema_version": {
+      "const": "1.0.0",
+      "type": "string"
+    }
+  },
+  "required": [
+    "product",
+    "rule_pack"
+  ],
+  "title": "shopcard-forge SuiteRenderRequest",
+  "type": "object"
+}
