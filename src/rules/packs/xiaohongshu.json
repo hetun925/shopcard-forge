@@ -1,0 +1,662 @@
+{
+  "banned_terms": [
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "replacements": [
+        "优选"
+      ],
+      "severity": "high",
+      "term": "顶级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "高水准"
+      ],
+      "severity": "medium",
+      "term": "天花板级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "诚意之作"
+      ],
+      "severity": "medium",
+      "term": "封神之作"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "经典款"
+      ],
+      "severity": "low",
+      "term": "封神级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "实力好物"
+      ],
+      "severity": "high",
+      "term": "地表最强"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "实力担当"
+      ],
+      "severity": "high",
+      "term": "宇宙最强"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "心头挚爱"
+      ],
+      "severity": "high",
+      "term": "天下第一"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "口碑之选"
+      ],
+      "severity": "high",
+      "term": "全网第一"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "匠心之作"
+      ],
+      "severity": "medium",
+      "term": "巅峰之作"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "舒适体验"
+      ],
+      "severity": "medium",
+      "term": "至尊体验"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "提亮肤色"
+      ],
+      "severity": "high",
+      "term": "三天美白"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "温和提亮"
+      ],
+      "severity": "medium",
+      "term": "七天淡斑"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "淡斑护理"
+      ],
+      "severity": "high",
+      "term": "七天祛斑"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "夜间修护"
+      ],
+      "severity": "high",
+      "term": "一夜回春"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "净痘护理"
+      ],
+      "severity": "high",
+      "term": "根除痘痘"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "净痘呵护"
+      ],
+      "severity": "high",
+      "term": "永久祛痘"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "自然提亮"
+      ],
+      "severity": "high",
+      "term": "一抹即白"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "自然光泽感"
+      ],
+      "severity": "medium",
+      "term": "秒变冷白皮"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "健康轻生活"
+      ],
+      "severity": "high",
+      "term": "七天瘦十斤"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "轻盈感"
+      ],
+      "severity": "medium",
+      "term": "躺瘦"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "轻盈感"
+      ],
+      "severity": "high",
+      "term": "暴瘦"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "体重管理"
+      ],
+      "severity": "high",
+      "term": "包瘦"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "温和植萃配方"
+      ],
+      "severity": "high",
+      "term": "纯天然零刺激"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "纯净配方"
+      ],
+      "severity": "medium",
+      "term": "零添加"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "改善"
+      ],
+      "severity": "high",
+      "term": "根治"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "replacements": [
+        "享"
+      ],
+      "severity": "low",
+      "term": "赠"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "加享"
+      ],
+      "severity": "medium",
+      "term": "赠送"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "私信咨询"
+      ],
+      "severity": "high",
+      "term": "私信领福利"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "私信交流"
+      ],
+      "severity": "medium",
+      "term": "关注后私信"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "点赞收藏"
+      ],
+      "severity": "high",
+      "term": "点赞收藏送"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "评论交流"
+      ],
+      "severity": "high",
+      "term": "评论抽免单"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "关注动态"
+      ],
+      "severity": "high",
+      "term": "关注抽奖"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "分享使用心得"
+      ],
+      "severity": "medium",
+      "term": "转发笔记抽奖"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "随心选"
+      ],
+      "severity": "medium",
+      "term": "免费送"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "值得了解"
+      ],
+      "severity": "low",
+      "term": "此生必入"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "值得看看"
+      ],
+      "severity": "low",
+      "term": "不买后悔"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "查看主页"
+      ],
+      "severity": "medium",
+      "term": "点击主页领"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "日常交流"
+      ],
+      "severity": "high",
+      "term": "加群领福利"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "发私信"
+      ],
+      "severity": "high",
+      "term": "加微信"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内信"
+      ],
+      "severity": "high",
+      "term": "微信号"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "私信"
+      ],
+      "severity": "high",
+      "term": "加微"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "私信"
+      ],
+      "severity": "high",
+      "term": "薇信"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "私信"
+      ],
+      "severity": "medium",
+      "term": "威信"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内私信"
+      ],
+      "severity": "high",
+      "term": "私信加微"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内私聊"
+      ],
+      "severity": "high",
+      "term": "加微私聊"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "私信联系"
+      ],
+      "severity": "high",
+      "term": "扫码加微"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内联系"
+      ],
+      "severity": "high",
+      "term": "微信扫码"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "查看详情"
+      ],
+      "severity": "medium",
+      "term": "私聊发链接"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "店内下单"
+      ],
+      "severity": "high",
+      "term": "外链下单"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "店内购买"
+      ],
+      "severity": "high",
+      "term": "站外购买"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "笔记里找"
+      ],
+      "severity": "high",
+      "term": "去某宝搜"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "同风格款"
+      ],
+      "severity": "medium",
+      "term": "某宝同款"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内好物"
+      ],
+      "severity": "medium",
+      "term": "拼夕夕"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "线上支付"
+      ],
+      "severity": "high",
+      "term": "线下转账"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "平台支付"
+      ],
+      "severity": "high",
+      "term": "私下转账"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "使用平台支付"
+      ],
+      "severity": "high",
+      "term": "个人微信收款"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "私信咨询"
+      ],
+      "severity": "high",
+      "term": "留微信号"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "社区口碑之选"
+      ],
+      "severity": "high",
+      "term": "小红书官方推荐"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "日常活动价"
+      ],
+      "severity": "medium",
+      "term": "官方内部价"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "活动专供"
+      ],
+      "severity": "low",
+      "term": "平台特批"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "品牌正规授权"
+      ],
+      "severity": "medium",
+      "term": "官方唯一授权"
+    }
+  ],
+  "canvas_presets": [
+    {
+      "height": 1080,
+      "ratio": "1:1",
+      "width": 1080
+    },
+    {
+      "height": 1440,
+      "ratio": "3:4",
+      "width": 1080
+    }
+  ],
+  "display_name_en": "Xiaohongshu Conservative Baseline",
+  "display_name_zh": "小红书规则包",
+  "keyword_policy": {
+    "max_density_ratio": 0.18,
+    "max_repeat_count": 2,
+    "min_coverage_ratio": 0.5
+  },
+  "language": "zh-CN",
+  "layout_policy": {
+    "max_badges": 1,
+    "max_title_lines": 3,
+    "min_body_contrast": 4.5,
+    "min_large_contrast": 3.0
+  },
+  "pack_id": "hetun-xiaohongshu-core",
+  "platform_id": "xiaohongshu",
+  "safe_area_1x1": {
+    "bottom": 0.15,
+    "left": 0.1,
+    "right": 0.1,
+    "top": 0.1
+  },
+  "safe_area_3x4": {
+    "bottom": 0.2,
+    "left": 0.1,
+    "right": 0.11,
+    "top": 0.1
+  },
+  "schema_version": "1.0.0",
+  "source_note": "本规则包为 shopcard-forge 原创整理的保守工程启发式基线，非平台官方文件、非法律意见；用于商品主图与标题文案的风险提示，支持通过 pack_dir 外部同名 JSON 文件和 overrides 参数热插拔覆盖。侧重私信与站外导流及互动诱导识别，竖版画布底部预留社区界面安全留白。",
+  "title_limits": {
+    "byte_encoding": "utf-8",
+    "count_mode": "codepoint",
+    "max_bytes": 90,
+    "max_chars": 30,
+    "min_chars": 4
+  },
+  "version": "0.1.0"
+}

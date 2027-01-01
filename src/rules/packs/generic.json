@@ -1,0 +1,613 @@
+{
+  "banned_terms": [
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "replacements": [
+        "优选"
+      ],
+      "severity": "high",
+      "term": "顶级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "细腻"
+      ],
+      "severity": "medium",
+      "term": "极致"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "臻选"
+      ],
+      "severity": "high",
+      "term": "至尊"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "匠心之作"
+      ],
+      "severity": "medium",
+      "term": "巅峰之作"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "专业级"
+      ],
+      "severity": "medium",
+      "term": "殿堂级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "高规格"
+      ],
+      "severity": "low",
+      "term": "天花板级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "表现出色"
+      ],
+      "severity": "high",
+      "term": "首屈一指"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "别具一格"
+      ],
+      "severity": "medium",
+      "term": "无与伦比"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "少见巧思"
+      ],
+      "severity": "medium",
+      "term": "绝无仅有"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "别具一格"
+      ],
+      "severity": "high",
+      "term": "空前绝后"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "行业优选"
+      ],
+      "severity": "high",
+      "term": "行业第一"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "口碑之选"
+      ],
+      "severity": "high",
+      "term": "全网第一"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "口碑之选"
+      ],
+      "severity": "high",
+      "term": "销量第一"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "实力升级"
+      ],
+      "severity": "high",
+      "term": "史上最强"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "高标准"
+      ],
+      "severity": "medium",
+      "term": "最高级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "优选之选"
+      ],
+      "severity": "medium",
+      "term": "最佳之选"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "原创整理的极限或绝对化表述保守提示",
+      "replacements": [
+        "扎实品质"
+      ],
+      "severity": "low",
+      "term": "王者品质"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "日常养护"
+      ],
+      "severity": "high",
+      "term": "包治百病"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "温和护理"
+      ],
+      "severity": "high",
+      "term": "药到病除"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "持续护理"
+      ],
+      "severity": "high",
+      "term": "彻底根治"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "持久呵护"
+      ],
+      "severity": "high",
+      "term": "永不复发"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "渐进式改善"
+      ],
+      "severity": "high",
+      "term": "百分百见效"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "温和亲肤"
+      ],
+      "severity": "high",
+      "term": "零副作用"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "安心之选"
+      ],
+      "severity": "high",
+      "term": "绝对安全"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "及时响应"
+      ],
+      "severity": "medium",
+      "term": "立竿见影"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "易用省心"
+      ],
+      "severity": "medium",
+      "term": "一用就灵"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "长效稳定"
+      ],
+      "severity": "high",
+      "term": "永久有效"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "日常呵护"
+      ],
+      "severity": "high",
+      "term": "神奇疗效"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "有改善"
+      ],
+      "severity": "high",
+      "term": "包见效"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "原创整理的功效承诺或医疗化暗示保守提示",
+      "replacements": [
+        "改善"
+      ],
+      "severity": "high",
+      "term": "根治"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "replacements": [
+        "享"
+      ],
+      "severity": "low",
+      "term": "赠"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "加享",
+        "礼遇"
+      ],
+      "severity": "medium",
+      "term": "赠送"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "双件优享"
+      ],
+      "severity": "medium",
+      "term": "买一送一"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "限时甄选"
+      ],
+      "severity": "medium",
+      "term": "限时抢购"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "本期尾声"
+      ],
+      "severity": "medium",
+      "term": "最后一天"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "心仪趁早选"
+      ],
+      "severity": "medium",
+      "term": "错过再等一年"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "实惠出清"
+      ],
+      "severity": "medium",
+      "term": "亏本甩卖"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "库存出清"
+      ],
+      "severity": "low",
+      "term": "清仓大甩卖"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "活动价"
+      ],
+      "severity": "medium",
+      "term": "秒杀价"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "热销选购"
+      ],
+      "severity": "medium",
+      "term": "疯狂抢购"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "值得看看"
+      ],
+      "severity": "low",
+      "term": "不买后悔"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "活动进行中"
+      ],
+      "severity": "low",
+      "term": "抢购倒计时"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "原创整理的促销或互动诱导表述保守提示",
+      "replacements": [
+        "实在好价格"
+      ],
+      "severity": "high",
+      "term": "全网最低价"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内联系"
+      ],
+      "severity": "high",
+      "term": "添加微信"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内信"
+      ],
+      "severity": "medium",
+      "term": "微信号"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "站内咨询"
+      ],
+      "severity": "medium",
+      "term": "加微"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "关注店铺"
+      ],
+      "severity": "medium",
+      "term": "扫码进群"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "关注店铺动态"
+      ],
+      "severity": "medium",
+      "term": "关注公众号"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "平台内交易"
+      ],
+      "severity": "high",
+      "term": "私下交易"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "线上支付"
+      ],
+      "severity": "high",
+      "term": "线下转账"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "店内下单"
+      ],
+      "severity": "high",
+      "term": "站外下单"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "店内下单"
+      ],
+      "severity": "medium",
+      "term": "私聊下单"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "查看详情"
+      ],
+      "severity": "medium",
+      "term": "跳转外链"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "原创整理的站外导流或私下交易风险保守提示",
+      "replacements": [
+        "通过平台"
+      ],
+      "severity": "high",
+      "term": "绕过平台"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "品牌甄选"
+      ],
+      "severity": "medium",
+      "term": "官方指定"
+    },
+    {
+      "category": "platform",
+      "match_mode": "substring",
+      "note": "原创整理的平台规则敏感表述保守提示",
+      "replacements": [
+        "活动专供"
+      ],
+      "severity": "low",
+      "term": "平台特批"
+    }
+  ],
+  "canvas_presets": [
+    {
+      "height": 1080,
+      "ratio": "1:1",
+      "width": 1080
+    },
+    {
+      "height": 1440,
+      "ratio": "3:4",
+      "width": 1080
+    }
+  ],
+  "display_name_en": "Generic Conservative Baseline",
+  "display_name_zh": "通用保守基线",
+  "keyword_policy": {
+    "max_density_ratio": 0.2,
+    "max_repeat_count": 2,
+    "min_coverage_ratio": 0.6
+  },
+  "language": "zh-CN",
+  "layout_policy": {
+    "max_badges": 3,
+    "max_title_lines": 2,
+    "min_body_contrast": 4.5,
+    "min_large_contrast": 3.0
+  },
+  "pack_id": "hetun-generic-core",
+  "platform_id": "generic",
+  "safe_area_1x1": {
+    "bottom": 0.1,
+    "left": 0.08,
+    "right": 0.08,
+    "top": 0.08
+  },
+  "safe_area_3x4": {
+    "bottom": 0.14,
+    "left": 0.08,
+    "right": 0.08,
+    "top": 0.08
+  },
+  "schema_version": "1.0.0",
+  "source_note": "本规则包为 shopcard-forge 原创整理的保守工程启发式基线，非平台官方文件、非法律意见；用于商品主图与标题文案的风险提示，支持通过 pack_dir 外部同名 JSON 文件和 overrides 参数热插拔覆盖。适用于通用中文商品标题与卖点文案的保守审查。",
+  "title_limits": {
+    "byte_encoding": "utf-8",
+    "count_mode": "codepoint",
+    "max_bytes": 120,
+    "max_chars": 40,
+    "min_chars": 4
+  },
+  "version": "0.1.0"
+}
