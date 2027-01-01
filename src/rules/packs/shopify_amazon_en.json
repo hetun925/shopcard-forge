@@ -1,0 +1,673 @@
+{
+  "banned_terms": [
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "replacements": [
+        "fine"
+      ],
+      "severity": "high",
+      "term": "best"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "superior"
+      ],
+      "severity": "high",
+      "term": "ultimate"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "premium"
+      ],
+      "severity": "medium",
+      "term": "supreme"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "precise"
+      ],
+      "severity": "high",
+      "term": "perfect"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "smooth"
+      ],
+      "severity": "medium",
+      "term": "flawless"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "distinct"
+      ],
+      "severity": "high",
+      "term": "unmatched"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "distinct"
+      ],
+      "severity": "high",
+      "term": "unrivaled"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "competitive"
+      ],
+      "severity": "high",
+      "term": "unbeatable"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "select"
+      ],
+      "severity": "medium",
+      "term": "finest"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "high grade"
+      ],
+      "severity": "medium",
+      "term": "world class"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "leading"
+      ],
+      "severity": "high",
+      "term": "number one"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "high grade"
+      ],
+      "severity": "medium",
+      "term": "highest quality"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "fair price"
+      ],
+      "severity": "high",
+      "term": "lowest price"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "budget"
+      ],
+      "severity": "high",
+      "term": "cheapest"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for superlative or absolute claims",
+      "replacements": [
+        "good value"
+      ],
+      "severity": "high",
+      "term": "best value"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "designed"
+      ],
+      "severity": "high",
+      "term": "guaranteed"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "soothe"
+      ],
+      "severity": "high",
+      "term": "cure"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "eases"
+      ],
+      "severity": "high",
+      "term": "cures"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "care"
+      ],
+      "severity": "medium",
+      "term": "heal"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "gentle"
+      ],
+      "severity": "high",
+      "term": "miracle"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "remarkable"
+      ],
+      "severity": "high",
+      "term": "miraculous"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "lab tested"
+      ],
+      "severity": "high",
+      "term": "clinically proven"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "lab checked"
+      ],
+      "severity": "high",
+      "term": "fda approved"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "reliable"
+      ],
+      "severity": "high",
+      "term": "100% effective"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "gentle formula"
+      ],
+      "severity": "high",
+      "term": "no side effects"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "mild formula"
+      ],
+      "severity": "medium",
+      "term": "zero side effects"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "lasting care"
+      ],
+      "severity": "high",
+      "term": "permanent cure"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "steady results"
+      ],
+      "severity": "high",
+      "term": "instant results"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "daily balance"
+      ],
+      "severity": "high",
+      "term": "lose weight fast"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "active living"
+      ],
+      "severity": "high",
+      "term": "melt fat"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for unsubstantiated efficacy promises",
+      "replacements": [
+        "daily care"
+      ],
+      "severity": "medium",
+      "term": "reverse aging"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "bonus gift"
+      ],
+      "severity": "medium",
+      "term": "free gift"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "shipping included"
+      ],
+      "severity": "medium",
+      "term": "free shipping"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "bundle option"
+      ],
+      "severity": "medium",
+      "term": "buy one get one"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "pair deal"
+      ],
+      "severity": "medium",
+      "term": "buy 1 get 1"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "current offer"
+      ],
+      "severity": "medium",
+      "term": "limited time"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "while stocked"
+      ],
+      "severity": "high",
+      "term": "last chance"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "view details"
+      ],
+      "severity": "medium",
+      "term": "act now"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "browse"
+      ],
+      "severity": "medium",
+      "term": "hurry"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "see more"
+      ],
+      "severity": "medium",
+      "term": "do not miss"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "check offer"
+      ],
+      "severity": "medium",
+      "term": "claim now"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "store credit"
+      ],
+      "severity": "high",
+      "term": "cashback"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "product feedback"
+      ],
+      "severity": "high",
+      "term": "review for gift"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "honest review"
+      ],
+      "severity": "high",
+      "term": "free for review"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "return policy"
+      ],
+      "severity": "medium",
+      "term": "money back guarantee"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for aggressive promotional inducements",
+      "replacements": [
+        "current price"
+      ],
+      "severity": "high",
+      "term": "lowest price ever"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "customer support"
+      ],
+      "severity": "high",
+      "term": "whatsapp"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "support page"
+      ],
+      "severity": "high",
+      "term": "wechat"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "support page"
+      ],
+      "severity": "medium",
+      "term": "telegram"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "product page"
+      ],
+      "severity": "high",
+      "term": "off amazon"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "brand store"
+      ],
+      "severity": "high",
+      "term": "outside amazon"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "standard checkout"
+      ],
+      "severity": "medium",
+      "term": "direct transfer"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "standard payment"
+      ],
+      "severity": "high",
+      "term": "wire transfer"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "secure checkout"
+      ],
+      "severity": "high",
+      "term": "paypal friends"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "product details"
+      ],
+      "severity": "medium",
+      "term": "external link"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "see listing"
+      ],
+      "severity": "medium",
+      "term": "visit our website"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "ask seller"
+      ],
+      "severity": "medium",
+      "term": "dm us"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "message seller"
+      ],
+      "severity": "medium",
+      "term": "email us directly"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for off-platform diversion attempts",
+      "replacements": [
+        "read label"
+      ],
+      "severity": "medium",
+      "term": "scan qr code"
+    },
+    {
+      "category": "platform",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for platform trust claims",
+      "replacements": [
+        "customer favorite"
+      ],
+      "severity": "medium",
+      "term": "amazon choice"
+    },
+    {
+      "category": "platform",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for platform trust claims",
+      "replacements": [
+        "listed item"
+      ],
+      "severity": "high",
+      "term": "amazon approved"
+    },
+    {
+      "category": "platform",
+      "match_mode": "word_boundary",
+      "note": "Original conservative heuristic for platform trust claims",
+      "replacements": [
+        "brand listing"
+      ],
+      "severity": "medium",
+      "term": "official amazon"
+    }
+  ],
+  "canvas_presets": [
+    {
+      "height": 1080,
+      "ratio": "1:1",
+      "width": 1080
+    },
+    {
+      "height": 1440,
+      "ratio": "3:4",
+      "width": 1080
+    }
+  ],
+  "display_name_en": "Shopify Amazon EN Conservative Baseline",
+  "display_name_zh": "英文站规则包",
+  "keyword_policy": {
+    "max_density_ratio": 0.22,
+    "max_repeat_count": 2,
+    "min_coverage_ratio": 0.6
+  },
+  "language": "en-US",
+  "layout_policy": {
+    "max_badges": 0,
+    "max_title_lines": 3,
+    "min_body_contrast": 4.5,
+    "min_large_contrast": 3.0
+  },
+  "pack_id": "hetun-shopify-amazon-en-core",
+  "platform_id": "shopify_amazon_en",
+  "safe_area_1x1": {
+    "bottom": 0.08,
+    "left": 0.07,
+    "right": 0.07,
+    "top": 0.07
+  },
+  "safe_area_3x4": {
+    "bottom": 0.11,
+    "left": 0.07,
+    "right": 0.07,
+    "top": 0.07
+  },
+  "schema_version": "1.0.0",
+  "source_note": "Original conservative engineering heuristic baseline curated from scratch for shopcard-forge; it is not an official platform document and not legal advice. Supports hot-plugging via pack_dir external JSON files and overrides mapping. Title count_mode uses utf16_unit for English sizing.",
+  "title_limits": {
+    "byte_encoding": "utf-8",
+    "count_mode": "utf16_unit",
+    "max_bytes": 200,
+    "max_chars": 180,
+    "min_chars": 10
+  },
+  "version": "0.1.0"
+}
