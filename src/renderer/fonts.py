@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import io
 import os
 import sys
 from functools import lru_cache
@@ -12,11 +13,43 @@ from PIL import ImageFont
 from src.contracts import ErrorCode, ForgeError
 
 
+def _basic_layout_engine():
+    """Return the FreeType BASIC layout engine enum across Pillow >= 9.1 versions."""
+    layout_enum = getattr(ImageFont, "Layout", None)
+    if layout_enum is not None and hasattr(layout_enum, "BASIC"):
+        return layout_enum.BASIC
+    return getattr(ImageFont, "LAYOUT_BASIC", None)
+
+
+def _ensure_basic_layout(font, size: int):
+    """Force FreeType BASIC layout so RAQM never rejects separators such as U+2028/U+2029."""
+    if not isinstance(font, ImageFont.FreeTypeFont):
+        return font
+    basic = _basic_layout_engine()
+    if basic is None or getattr(font, "layout_engine", None) == basic:
+        return font
+    path = getattr(font, "path", None)
+    source = None
+    if isinstance(path, (str, bytes)):
+        source = path
+    elif hasattr(path, "getvalue"):
+        source = io.BytesIO(path.getvalue())
+    elif isinstance(getattr(font, "font_bytes", None), bytes) and font.font_bytes:
+        source = io.BytesIO(font.font_bytes)
+    if source is None:
+        return font
+    try:
+        return ImageFont.truetype(source, size=size, layout_engine=basic)
+    except Exception:
+        return font
+
+
 def _load_default_font(size: int):
     try:
-        return ImageFont.load_default(size=size)
+        default_font = ImageFont.load_default(size=size)
     except TypeError:
-        return ImageFont.load_default()
+        default_font = ImageFont.load_default()
+    return _ensure_basic_layout(default_font, size)
 
 
 @lru_cache(maxsize=128)
@@ -26,6 +59,12 @@ def _default_font_cached(size: int):
 
 @lru_cache(maxsize=256)
 def _truetype_cached(path_str: str, size: int):
+    basic = _basic_layout_engine()
+    if basic is not None:
+        try:
+            return ImageFont.truetype(path_str, size=size, layout_engine=basic)
+        except TypeError:
+            pass
     return ImageFont.truetype(path_str, size=size)
 
 

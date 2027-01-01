@@ -205,7 +205,7 @@ argparse 强制互斥组（违反退出码 **2**，`INVALID_ARGUMENT`）：
 
 - **显式 `--font` 缺失或不可加载**：无论 `--strict-fonts` 是否开启，一律抛 `FONT_NOT_FOUND`（退出码 4）。
 - **缺字形检测**：非空白字符渲染位图与 `.notdef` 豆腐块掩码对比。需要渲染的 CJK 字符缺字形时：
-  - 默认 `strict_fonts=False`：自动替换为确定性的 ASCII 功能标签（例如 `POINT 01`、`C01 #A3B8CC`），并在图片/manifest/report 的 `warnings` 中按首次出现顺序去重追加 `FONT_FALLBACK_ASCII`。**绝不画静默豆腐块，也绝不假装中文已完整还原**。交付时必须向用户披露 `FONT_FALLBACK_ASCII`，建议用 `--font` 指定中文字体（如 Noto Sans CJK SC / 思源黑体 / 微软雅黑）或安装中文字体。
+  - 默认 `strict_fonts=False`：自动替换为确定性的 ASCII 功能标签（例如 `POINT 01`、`C01 #A3B8CC`），并在图片/manifest/report 的 `warnings` 中按首次出现顺序去重追加 `FONT_FALLBACK_ASCII`。**绝不画静默豆腐块，也绝不假装中文已完整还原**。交付时必须向用户披露 `FONT_FALLBACK_ASCII`，建议用 `--font` 指定中文字体（如 Noto Sans CJK SC / 思源黑体 / 微软雅黑）或安装中文字体（Debian/Ubuntu Linux 可执行 `sudo apt-get install -y fonts-noto-cjk`）。字体测量统一使用 FreeType `BASIC` 排版引擎，保证跨平台字宽口径一致并避免 RAQM 对换行/段落分隔符（U+2028/U+2029）崩溃。
   - `strict_fonts=True`（`--strict-fonts`）：直接抛 `FONT_GLYPH_MISSING`（退出码 4），拒绝降级输出。
 - 纯几何美术背景本身不依赖任何字体即可绘制。
 

@@ -204,7 +204,7 @@ Resolution order: explicit `--font` (`font_path`) -> environment variable `SHOPC
 
 - Explicit `--font` that is missing or unloadable **always** raises `FONT_NOT_FOUND` (exit 4), even when `strict_fonts=False`.
 - Missing glyph detection compares rendered glyph masks against `.notdef` for noncharacters (skipping whitespace). When required CJK characters lack coverage:
-  - Default (`strict_fonts=False`): substitutes deterministic ASCII functional labels (such as `POINT 01` and `C01 #A3B8CC`) and appends warning code `FONT_FALLBACK_ASCII` to artifact/manifest `warnings` and report `warnings` (deduped in first-seen order). It never renders silent tofu boxes or claims full CJK fidelity. Always disclose `FONT_FALLBACK_ASCII` to users and suggest `--font` with a CJK font (e.g. Noto Sans CJK SC) or installing one.
+  - Default (`strict_fonts=False`): substitutes deterministic ASCII functional labels (such as `POINT 01` and `C01 #A3B8CC`) and appends warning code `FONT_FALLBACK_ASCII` to artifact/manifest `warnings` and report `warnings` (deduped in first-seen order). It never renders silent tofu boxes or claims full CJK fidelity. Always disclose `FONT_FALLBACK_ASCII` to users and suggest `--font` with a CJK font (e.g. Noto Sans CJK SC) or installing one (on Debian/Ubuntu Linux: `sudo apt-get install -y fonts-noto-cjk`). Font measurement uses FreeType `BASIC` layout for deterministic cross-platform widths and immunity to RAQM separator crashes (U+2028/U+2029).
   - `strict_fonts=True` (`--strict-fonts`): raises `FONT_GLYPH_MISSING` (exit 4) instead of substituting.
 - Pure geometric art renders without fonts.
 
