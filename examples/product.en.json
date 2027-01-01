@@ -1,0 +1,248 @@
+{
+  "badge_text": "DEMO",
+  "category_label": "Drinkware · Synthetic Demo",
+  "colors": [
+    {
+      "code": "C01",
+      "hex_color": "#A3B8CC",
+      "name": "Mist Blue",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C02",
+      "hex_color": "#D9C8A9",
+      "name": "Sandstone Beige",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C03",
+      "hex_color": "#8FA98F",
+      "name": "Moss Green",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C04",
+      "hex_color": "#C97B63",
+      "name": "Terracotta",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C05",
+      "hex_color": "#5C7893",
+      "name": "Slate Navy",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C06",
+      "hex_color": "#E3D5B8",
+      "name": "Oat Cream",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C07",
+      "hex_color": "#7A8B6F",
+      "name": "Olive Grey",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C08",
+      "hex_color": "#D49CA3",
+      "name": "Soft Blush",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C09",
+      "hex_color": "#3F5E78",
+      "name": "Deep Ocean",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C10",
+      "hex_color": "#B5C4B1",
+      "name": "Sage",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C11",
+      "hex_color": "#E0B084",
+      "name": "Warm Apricot",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C12",
+      "hex_color": "#6E5A7E",
+      "name": "Dusk Violet",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C13",
+      "hex_color": "#C4D6DF",
+      "name": "Glacier Blue",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C14",
+      "hex_color": "#8C6D53",
+      "name": "Caramel",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C15",
+      "hex_color": "#4F6F64",
+      "name": "Pine Teal",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C16",
+      "hex_color": "#D8E2DC",
+      "name": "Grey Mint",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C17",
+      "hex_color": "#B86B77",
+      "name": "Dusty Rose",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C18",
+      "hex_color": "#334E68",
+      "name": "Ink Cyan",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C19",
+      "hex_color": "#E8C468",
+      "name": "Amber Yellow",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C20",
+      "hex_color": "#6C8EAD",
+      "name": "Haze Blue",
+      "note": "Synthetic swatch (demo)"
+    },
+    {
+      "code": "C21",
+      "hex_color": "#9B6A4F",
+      "name": "Chestnut",
+      "note": "Synthetic swatch (demo)"
+    }
+  ],
+  "demo_art": {
+    "accent_hex": "#E9C46A",
+    "motif": "wave",
+    "primary_hex": "#1D3557",
+    "secondary_hex": "#457B9D"
+  },
+  "image_rel_path": null,
+  "keywords": [
+    "tumbler",
+    "insulated",
+    "travel cup",
+    "matte"
+  ],
+  "price_text": "Demo from $15",
+  "product_id": "demo-tumbler-001",
+  "schema_version": "1.0.0",
+  "selling_points": [
+    "Double-wall insulated body",
+    "Lightweight one-hand carry",
+    "Fine matte scratch-resistant finish"
+  ],
+  "skus": [
+    {
+      "attributes": [
+        {
+          "key": "Capacity",
+          "value": "350 mL"
+        },
+        {
+          "key": "Height",
+          "value": "16.5 cm"
+        },
+        {
+          "key": "Diameter",
+          "value": "6.8 cm"
+        },
+        {
+          "key": "Weight",
+          "value": "210 g"
+        },
+        {
+          "key": "Material",
+          "value": "Double-wall steel"
+        }
+      ],
+      "badge": "SYNTHETIC",
+      "label": "350 mL Compact",
+      "price_text": "Demo $12",
+      "sku_id": "SKU-350"
+    },
+    {
+      "attributes": [
+        {
+          "key": "Capacity",
+          "value": "500 mL"
+        },
+        {
+          "key": "Height",
+          "value": "19.2 cm"
+        },
+        {
+          "key": "Diameter",
+          "value": "7.0 cm"
+        },
+        {
+          "key": "Weight",
+          "value": "265 g"
+        },
+        {
+          "key": "Material",
+          "value": "Double-wall steel"
+        }
+      ],
+      "badge": "SYNTHETIC",
+      "label": "500 mL Standard",
+      "price_text": "Demo $15",
+      "sku_id": "SKU-500"
+    },
+    {
+      "attributes": [
+        {
+          "key": "Capacity",
+          "value": "750 mL"
+        },
+        {
+          "key": "Height",
+          "value": "23.0 cm"
+        },
+        {
+          "key": "Diameter",
+          "value": "7.5 cm"
+        },
+        {
+          "key": "Weight",
+          "value": "340 g"
+        },
+        {
+          "key": "Material",
+          "value": "Double-wall steel"
+        }
+      ],
+      "badge": "SYNTHETIC",
+      "label": "750 mL Large",
+      "price_text": "Demo $18",
+      "sku_id": "SKU-750"
+    }
+  ],
+  "spec_columns": [
+    "Capacity",
+    "Height",
+    "Diameter",
+    "Weight",
+    "Material"
+  ],
+  "subtitle": "Commute · Desk hydration · Lightweight carry",
+  "title": "best double wall insulated tumbler travel cup matte finish"
+}

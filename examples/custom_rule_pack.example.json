@@ -1,0 +1,104 @@
+{
+  "banned_terms": [
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "Synthetic extreme claim example; equal-length replacement.",
+      "replacements": [
+        "优选"
+      ],
+      "severity": "high",
+      "term": "顶级"
+    },
+    {
+      "category": "extreme",
+      "match_mode": "substring",
+      "note": "Synthetic price superlative example.",
+      "replacements": [
+        "更实惠"
+      ],
+      "severity": "medium",
+      "term": "最划算"
+    },
+    {
+      "category": "efficacy",
+      "match_mode": "substring",
+      "note": "Synthetic absolute durability claim.",
+      "replacements": [
+        "持久耐用"
+      ],
+      "severity": "high",
+      "term": "永久耐用"
+    },
+    {
+      "category": "inducement",
+      "match_mode": "substring",
+      "note": "Synthetic coercive click inducement.",
+      "replacements": [
+        "欢迎选购"
+      ],
+      "severity": "medium",
+      "term": "点击必抢"
+    },
+    {
+      "category": "diversion",
+      "match_mode": "substring",
+      "note": "Synthetic off-platform diversion phrase.",
+      "replacements": [
+        "店内领券"
+      ],
+      "severity": "medium",
+      "term": "加群领券"
+    }
+  ],
+  "canvas_presets": [
+    {
+      "height": 1080,
+      "ratio": "1:1",
+      "width": 1080
+    },
+    {
+      "height": 1440,
+      "ratio": "3:4",
+      "width": 1080
+    }
+  ],
+  "display_name_en": "My Shop Custom Rules (Synthetic Example)",
+  "display_name_zh": "我的店铺自定义规则（合成示例）",
+  "keyword_policy": {
+    "max_density_ratio": 0.2,
+    "max_repeat_count": 2,
+    "min_coverage_ratio": 0.6
+  },
+  "language": "zh-CN",
+  "layout_policy": {
+    "max_badges": 3,
+    "max_title_lines": 2,
+    "min_body_contrast": 4.5,
+    "min_large_contrast": 3.0
+  },
+  "pack_id": "my-shop-custom-example",
+  "platform_id": "my_shop_custom",
+  "safe_area_1x1": {
+    "bottom": 0.12,
+    "left": 0.08,
+    "right": 0.08,
+    "top": 0.08
+  },
+  "safe_area_3x4": {
+    "bottom": 0.14,
+    "left": 0.08,
+    "right": 0.08,
+    "top": 0.08
+  },
+  "schema_version": "1.0.0",
+  "source_note": "Original synthetic engineering example for hot-plug demonstration; conservative heuristic limits and phrases authored for testing, not scraped platform rules.",
+  "title_limits": {
+    "byte_encoding": "utf-8",
+    "count_mode": "codepoint",
+    "max_bytes": 180,
+    "max_chars": 60,
+    "min_chars": 8
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,248 @@
+{
+  "badge_text": "DEMO",
+  "category_label": "日用器皿 · 合成演示类目",
+  "colors": [
+    {
+      "code": "C01",
+      "hex_color": "#A3B8CC",
+      "name": "雾蓝",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C02",
+      "hex_color": "#D9C8A9",
+      "name": "砂岩米",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C03",
+      "hex_color": "#8FA98F",
+      "name": "苔绿",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C04",
+      "hex_color": "#C97B63",
+      "name": "陶土橘",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C05",
+      "hex_color": "#5C7893",
+      "name": "灰海军蓝",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C06",
+      "hex_color": "#E3D5B8",
+      "name": "燕麦米白",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C07",
+      "hex_color": "#7A8B6F",
+      "name": "橄榄灰绿",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C08",
+      "hex_color": "#D49CA3",
+      "name": "裸粉",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C09",
+      "hex_color": "#3F5E78",
+      "name": "深海蓝",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C10",
+      "hex_color": "#B5C4B1",
+      "name": "鼠尾草绿",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C11",
+      "hex_color": "#E0B084",
+      "name": "暖杏",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C12",
+      "hex_color": "#6E5A7E",
+      "name": "暮紫",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C13",
+      "hex_color": "#C4D6DF",
+      "name": "冰川蓝",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C14",
+      "hex_color": "#8C6D53",
+      "name": "焦糖棕",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C15",
+      "hex_color": "#4F6F64",
+      "name": "松石绿",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C16",
+      "hex_color": "#D8E2DC",
+      "name": "灰豆绿",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C17",
+      "hex_color": "#B86B77",
+      "name": "干枯玫瑰",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C18",
+      "hex_color": "#334E68",
+      "name": "墨青",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C19",
+      "hex_color": "#E8C468",
+      "name": "琥珀黄",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C20",
+      "hex_color": "#6C8EAD",
+      "name": "雾霾蓝",
+      "note": "合成演示色卡"
+    },
+    {
+      "code": "C21",
+      "hex_color": "#9B6A4F",
+      "name": "栗棕",
+      "note": "合成演示色卡"
+    }
+  ],
+  "demo_art": {
+    "accent_hex": "#E9C46A",
+    "motif": "arch",
+    "primary_hex": "#264653",
+    "secondary_hex": "#2A9D8F"
+  },
+  "image_rel_path": null,
+  "keywords": [
+    "随行杯",
+    "水杯",
+    "大容量",
+    "便携"
+  ],
+  "price_text": "演示价 ¥49 起",
+  "product_id": "demo-vessel-001",
+  "schema_version": "1.0.0",
+  "selling_points": [
+    "双层锁温结构 冷热皆宜",
+    "轻量杯身 单手持握",
+    "细密磨砂表面 不易留痕"
+  ],
+  "skus": [
+    {
+      "attributes": [
+        {
+          "key": "容量",
+          "value": "350 mL"
+        },
+        {
+          "key": "杯高",
+          "value": "16.5 cm"
+        },
+        {
+          "key": "口径",
+          "value": "6.8 cm"
+        },
+        {
+          "key": "净重",
+          "value": "210 g"
+        },
+        {
+          "key": "材质",
+          "value": "双层不锈钢"
+        }
+      ],
+      "badge": "合成SKU",
+      "label": "350 mL 轻巧款",
+      "price_text": "演示价 ¥39",
+      "sku_id": "SKU-350"
+    },
+    {
+      "attributes": [
+        {
+          "key": "容量",
+          "value": "500 mL"
+        },
+        {
+          "key": "杯高",
+          "value": "19.2 cm"
+        },
+        {
+          "key": "口径",
+          "value": "7.0 cm"
+        },
+        {
+          "key": "净重",
+          "value": "265 g"
+        },
+        {
+          "key": "材质",
+          "value": "双层不锈钢"
+        }
+      ],
+      "badge": "合成SKU",
+      "label": "500 mL 标准款",
+      "price_text": "演示价 ¥49",
+      "sku_id": "SKU-500"
+    },
+    {
+      "attributes": [
+        {
+          "key": "容量",
+          "value": "750 mL"
+        },
+        {
+          "key": "杯高",
+          "value": "23.0 cm"
+        },
+        {
+          "key": "口径",
+          "value": "7.5 cm"
+        },
+        {
+          "key": "净重",
+          "value": "340 g"
+        },
+        {
+          "key": "材质",
+          "value": "双层不锈钢"
+        }
+      ],
+      "badge": "合成SKU",
+      "label": "750 mL 畅饮款",
+      "price_text": "演示价 ¥59",
+      "sku_id": "SKU-750"
+    }
+  ],
+  "spec_columns": [
+    "容量",
+    "杯高",
+    "口径",
+    "净重",
+    "材质"
+  ],
+  "subtitle": "日常通勤 · 桌面补水 · 轻巧随行",
+  "title": "顶级双层隔热随行杯 大容量便携水杯 哑光质感多色可选"
+}
