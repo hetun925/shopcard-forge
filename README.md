@@ -1,6 +1,6 @@
 # shopcard-forge
 
-[简体中文文档](README.zh-CN.md) | [Repository](https://github.com/hetun925/shopcard-forge)
+**[中文说明](./README.zh-CN.md)** | [Repository](https://github.com/hetun925/shopcard-forge)
 
 - **Maintainer**: `hetun925`
 - **Repository**: `https://github.com/hetun925/shopcard-forge`
@@ -8,7 +8,38 @@
 - **Runtime**: Python >= 3.10 + Pillow (`Pillow>=9.1`). Contracts, compliance checker, offline viewer, and repository hygiene checker use only the Python standard library.
 - **Positioning**: Deterministic, local/offline e-commerce main image suite, color matrix, SKU comparison, compliance pre-check, and offline review page toolkit. **Zero cloud image-generation API calls**: your product data and images never leave the machine, and no diffusion API is involved (artwork is deterministic geometry and typography rendered locally by Pillow).
 
-> **Stage status (read this first)**: Frozen contracts and CLI wiring live on `main` (`CONTRACT_VERSION = "1.0.0"`, `schema_version = "1.0.0"`). Domain modules are implemented on parallel feature branches and merged by maintainers. Before all sibling branches are merged, unimplemented domain functions explicitly raise `NOT_IMPLEMENTED` and exit with code **70** (structured JSON on stderr, empty stdout) — never fake PNGs or dummy reports. `package_validator`, `--help`, `--version`, and contract tests work offline right now.
+> **Current release: [v0.1.1](https://github.com/hetun925/shopcard-forge/releases/tag/v0.1.1).** Rules, rendering, compliance checks, offline previews, and WorkBuddy packaging are implemented and merged into `main`. This patch fixes RAQM layout crashes and Linux CJK font compatibility. The frozen Python metadata, CLI version, and WorkBuddy manifests still report `0.1.0`; identify this patch by the Git tag, not by `--version` alone. `CONTRACT_VERSION` and `schema_version` remain `1.0.0`.
+
+## Copy to your AI for automatic installation
+
+Copy the entire prompt below into Codex, Claude Code, Cursor, or another coding assistant with terminal access. It installs the pinned source release, verifies a local demo, and downloads the three published WorkBuddy ZIPs for manual import. No PyPI publication of `shopcard-forge` is required.
+
+```text
+Install and verify shopcard-forge v0.1.1 from https://github.com/hetun925/shopcard-forge. Complete the steps and report actual results.
+
+1. Check the OS, shell, Git, Python >=3.10, pip/venv, and GitHub/PyPI connectivity. Install missing prerequisites with an available package manager where permitted. Use a new installation directory; preserve existing projects. If a step is blocked, report the reason and the exact next command.
+2. Obtain the pinned source:
+   git clone --branch v0.1.1 --depth 1 https://github.com/hetun925/shopcard-forge.git shopcard-forge-v0.1.1
+   cd shopcard-forge-v0.1.1
+   git describe --tags --exact-match
+   git rev-parse HEAD
+   Expect tag v0.1.1. Create a virtual environment with python -m venv .venv, using python3 or py -3 if needed. All following python commands must use that environment's interpreter: .venv/Scripts/python.exe on Windows or .venv/bin/python on macOS/Linux.
+3. Install the real rendering dependency and run the source CLI from the repository root:
+   python -m pip install "Pillow>=9.1"
+   python -m src.cli --version
+   python -m src.cli demo --out-dir out/demo
+   Do not try pip install shopcard-forge: the project is used from source. This v0.1.1 patch intentionally retains metadata/CLI version 0.1.0.
+4. Require exit code 0, stdout JSON with ok=true and artifact_count>0, and nonempty out/demo/manifest.json, report.json, report.md, preview.html, and images containing PNG and SVG files. The default demo deliberately includes a risk term; compliance findings are expected, so passed=false alone is not an installation failure. Report any FONT_FALLBACK_ASCII warning. If Debian/Ubuntu needs Chinese fonts, use sudo apt-get update followed by sudo apt-get install -y fonts-noto-cjk where permitted, then rerun the demo; alternatively use an installed CJK font with --font.
+5. Download and keep these original ZIPs in downloads/workbuddy-v0.1.1 for the user to import manually. Verify their SHA-256 values before reporting success:
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-forge.zip
+   SHA-256: da2fc3a580d49049463692f1629683a729e6afcc79247d5b7a0424293b050ad9
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-maker.zip
+   SHA-256: 1222333fcd9a728685c043726a7a94434a8371ef63c91ad9e188c862ed5366e5
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-team.zip
+   SHA-256: f6e6966ec503db9038487595b30e6ff2e551250517a5f09e2b0c92b010cf559e
+   Explain that forge is a standalone Skill imported through WorkBuddy skill management, maker is the solo expert 电商主图制作, and team is the four-member 电商主图专家团 imported through expert/plugin management. Each expert already embeds the Skill; importing all three is optional. The ZIPs include Python source, not a Python interpreter or Pillow. Do not automate WorkBuddy UI import.
+6. Report the environment and installation directory, Git tag/commit and actual CLI version, commands and exit codes, demo artifacts and warnings, all three ZIP locations/checksums, the manual import steps, and a reusable local demo command. Never claim success for an unfinished step.
+```
 
 ## Release category recommendations (WorkBuddy publishing)
 
@@ -34,9 +65,12 @@ Consumer-facing names use plain functional wording: solo `电商主图制作` (E
 
 ## Zero-install Quick Start
 
-Run from the repository root. There is nothing to build or `pip install` for `shopcard-forge` itself; only Pillow is needed for image rendering (`python -m pip install "Pillow>=9.1"` if Pillow is not already installed).
+Use Python >= 3.10. Obtain the pinned release below, then run from the repository root. There is nothing to build or `pip install` for `shopcard-forge` itself; only Pillow is needed for image rendering. A virtual environment is recommended; use its Python interpreter for the commands.
 
 ```bash
+git clone --branch v0.1.1 --depth 1 https://github.com/hetun925/shopcard-forge.git shopcard-forge-v0.1.1
+cd shopcard-forge-v0.1.1
+python -m pip install "Pillow>=9.1"
 python -m src.cli --version
 python -m src.cli --help
 
@@ -310,7 +344,7 @@ python -m tools.package_validator build --repo-root . --out-dir out/packages-cb 
 `build_packages` writes three deterministic ZIP files (each with one top-level directory `<package>/` and fixed timestamps `1980-01-01T00:00:00`):
 - `hetun-shopcard-forge.zip` -> Skill. Install/import the ZIP in WorkBuddy's Skill management (or place the unpacked `hetun-shopcard-forge` folder containing `SKILL.md` into WorkBuddy's skills directory so its directory name is `hetun-shopcard-forge`). Once loaded, `${CODEBUDDY_SKILL_DIR}` points to that skill root and prompts invoke `python "${CODEBUDDY_SKILL_DIR}/scripts/run_forge.py" ...`.
 - `hetun-shopcard-maker.zip` -> Solo expert. Import the expert ZIP in WorkBuddy's expert/plugin manager (or register the unpacked `hetun-shopcard-maker` directory with your local WorkBuddy registrar). Its bundled skill is inside the package at `skills/hetun-shopcard-forge`.
-- `hetun-shopcard-team.zip` -> 4-member expert team. Import the team ZIP the same way (or register the unpacked team directory). Each expert package is self-contained, so a delivery bundle that includes only an expert ZIP still carries the Skill and Python runtime it needs. When distributing to end users, pick the market and service categories from the release category table above (both experts use `categoryId: 07-SalesCommerce`).
+- `hetun-shopcard-team.zip` -> 4-member expert team. Import the team ZIP the same way (or register the unpacked team directory). Each expert package includes the complete Skill and Python source; Python >= 3.10 and Pillow must be installed separately. When distributing to end users, pick the market and service categories from the release category table above (both experts use `categoryId: 07-SalesCommerce`).
 
 ## `package_validator` usage and check coverage
 

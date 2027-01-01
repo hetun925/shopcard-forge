@@ -1,6 +1,6 @@
 # shopcard-forge（中文说明）
 
-[English README](README.md) | [仓库地址](https://github.com/hetun925/shopcard-forge)
+**[English](./README.md)** | [仓库地址](https://github.com/hetun925/shopcard-forge)
 
 - **Maintainer / 维护者**：`hetun925`
 - **仓库地址**：`https://github.com/hetun925/shopcard-forge`
@@ -8,7 +8,38 @@
 - **运行环境**：Python >= 3.10 + Pillow（`Pillow>=9.1`）。契约、合规检查器、离线审图页构建器与仓库卫生检查器只用 Python 标准库。
 - **产品定位**：确定性的本地/离线电商主图套图、色卡矩阵、SKU 参数对比、极限词与平台合规预检、单文件离线审图台工具。**零云端生图 API**：不上传任何商品资料或图片，也不调用扩散模型生图——画面由本地 Pillow 按几何与排版规则确定性绘制。
 
-> **项目阶段状态（请先阅读）**：冻结契约与 CLI 骨架在 `main` 上锁定（`CONTRACT_VERSION = "1.0.0"`，`schema_version = "1.0.0"`）。规则、渲染、检查、预览四个领域模块分别在 4 个并行 feature 分支实现后由维护者合并。在兄弟分支合入前，未实现的领域函数会显式抛出 `NOT_IMPLEMENTED` 并以退出码 **70** 退出（stderr 输出结构化 JSON，stdout 为空），绝不生成假 PNG 或占位报告。`package_validator`、`--help`、`--version` 与契约测试现在就能离线正常工作。
+> **当前发布版：[v0.1.1](https://github.com/hetun925/shopcard-forge/releases/tag/v0.1.1)。** 规则、渲染、合规检查、离线审图与 WorkBuddy 打包功能均已实现并合入 `main`。本补丁修复 RAQM 排版崩溃及 Linux 中文字体兼容问题。冻结的 Python 元数据、CLI 版本与 WorkBuddy 清单仍为 `0.1.0`，识别本补丁请核对 Git 标签，不能只看 `--version`；`CONTRACT_VERSION` 与 `schema_version` 仍为 `1.0.0`。
+
+## 复制给 AI 自动安装
+
+把下面整段提示词复制给能运行终端命令的 Codex、Claude Code、Cursor 等编程 AI，即可安装指定源码版本、验证本地 demo，并下载三个已发布的 WorkBuddy ZIP 供你手动导入。无需等待 `shopcard-forge` 发布到 PyPI。
+
+```text
+请安装并验证 shopcard-forge v0.1.1，仓库为 https://github.com/hetun925/shopcard-forge。请实际执行以下步骤，最后汇报真实结果。
+
+1. 检查操作系统、终端、Git、Python >=3.10、pip/venv，以及 GitHub/PyPI 网络连通性；缺少前置环境时，在权限允许的范围内用可用包管理器安装。选择全新的安装目录，保留已有项目。遇到阻断时说明原因并给出下一条可执行命令。
+2. 获取固定版本源码：
+   git clone --branch v0.1.1 --depth 1 https://github.com/hetun925/shopcard-forge.git shopcard-forge-v0.1.1
+   cd shopcard-forge-v0.1.1
+   git describe --tags --exact-match
+   git rev-parse HEAD
+   确认标签为 v0.1.1。用 python -m venv .venv 创建虚拟环境，必要时改用 python3 或 py -3。下文所有 python 命令均须使用该环境的解释器：Windows 为 .venv/Scripts/python.exe，macOS/Linux 为 .venv/bin/python。
+3. 安装真实渲染依赖，并在仓库根目录运行源码 CLI：
+   python -m pip install "Pillow>=9.1"
+   python -m src.cli --version
+   python -m src.cli demo --out-dir out/demo
+   不要执行 pip install shopcard-forge，本项目直接从源码运行。v0.1.1 补丁保留了元数据与 CLI 版本 0.1.0，这一差异符合当前发布内容。
+4. 验证退出码为 0、stdout JSON 中 ok=true 且 artifact_count>0，并检查 out/demo 下 manifest.json、report.json、report.md、preview.html 非空，images 中存在 PNG 与 SVG。默认 demo 故意含演示风险词，出现合规发现是预期行为，不能仅因 passed=false 判定安装失败。汇报 FONT_FALLBACK_ASCII 等警告。Debian/Ubuntu 缺少中文字体时，在权限允许时依次执行 sudo apt-get update、sudo apt-get install -y fonts-noto-cjk 后重跑；也可用 --font 指定已安装的中文字体。
+5. 将以下三个原始 ZIP 下载并保留在 downloads/workbuddy-v0.1.1，方便用户手动导入；汇报成功前逐个核对 SHA-256：
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-forge.zip
+   SHA-256: da2fc3a580d49049463692f1629683a729e6afcc79247d5b7a0424293b050ad9
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-maker.zip
+   SHA-256: 1222333fcd9a728685c043726a7a94434a8371ef63c91ad9e188c862ed5366e5
+   https://github.com/hetun925/shopcard-forge/releases/download/v0.1.1/hetun-shopcard-team.zip
+   SHA-256: f6e6966ec503db9038487595b30e6ff2e551250517a5f09e2b0c92b010cf559e
+   告诉用户：forge 是独立 Skill，在 WorkBuddy 技能管理中导入；maker 是“电商主图制作”单人专家，team 是“电商主图专家团”四人团队，在专家/插件管理中导入。专家包已内嵌 Skill，无需把三个包全部导入。ZIP 内含 Python 源码，不含 Python 解释器和 Pillow。不要自动操作 WorkBuddy 界面导入。
+6. 最终汇报环境与安装目录、Git 标签/提交和实际 CLI 版本、执行命令及退出码、demo 产物与警告、三个 ZIP 的保存位置和校验结果、手动导入步骤，以及以后可复用的本地 demo 命令。未完成的步骤如实说明。
+```
 
 ## 发布分类推荐表（WorkBuddy 上架选择）
 
@@ -34,9 +65,12 @@
 
 ## 零安装 Quick Start（快速上手）
 
-在**仓库根目录**运行。本仓库本身无需 `pip install` 或构建，只有图像渲染需要本机 Pillow（如未安装可执行 `python -m pip install "Pillow>=9.1"`）。
+需要 Python >= 3.10。先取得下方固定发布版，再在**仓库根目录**运行。本仓库本身无需 `pip install` 或构建，只有图像渲染需要 Pillow。建议创建虚拟环境，并用该环境的 Python 执行这些命令。
 
 ```bash
+git clone --branch v0.1.1 --depth 1 https://github.com/hetun925/shopcard-forge.git shopcard-forge-v0.1.1
+cd shopcard-forge-v0.1.1
+python -m pip install "Pillow>=9.1"
 python -m src.cli --version
 python -m src.cli --help
 
@@ -311,7 +345,7 @@ python -m tools.package_validator build --repo-root . --out-dir out/packages-cb 
 
 `build_packages` 产出 3 个确定性 ZIP（每个只有一个顶层目录 `<包名>/`，内部文件时间统一为 `1980-01-01T00:00:00`）：
 - `hetun-shopcard-forge.zip`（Skill 包）：在 WorkBuddy 技能管理入口导入该 ZIP，或把解压出的 `hetun-shopcard-forge` 文件夹（根含 `SKILL.md`）放到 WorkBuddy 的技能目录下，保持文件夹名为 `hetun-shopcard-forge`。加载后 `${CODEBUDDY_SKILL_DIR}` 即指向该技能根目录，提示词里统一调用 `python "${CODEBUDDY_SKILL_DIR}/scripts/run_forge.py" <子命令>`。
-- `hetun-shopcard-maker.zip`（单人专家包）：在 WorkBuddy 专家/插件管理入口导入该 ZIP，或用本机 WorkBuddy 注册流程注册解压后的 `hetun-shopcard-maker` 目录。包内已自带技能与 Python 运行时。
+- `hetun-shopcard-maker.zip`（单人专家包）：在 WorkBuddy 专家/插件管理入口导入该 ZIP，或用本机 WorkBuddy 注册流程注册解压后的 `hetun-shopcard-maker` 目录。包内已自带完整技能与 Python 源码；Python >= 3.10 和 Pillow 需在本机另行安装。
 - `hetun-shopcard-team.zip`（4 人专家团包）：同样导入 ZIP 或注册解压目录。每个专家包都是自包含的，因此只向最终用户分发某一个专家 ZIP 也能离线运行其中的 Skill；若面向特定场景做单包交付，按需选择对应 ZIP 即可。上架时按上文「发布分类推荐表」分别选择市场展示分类与服务类目（两个专家包 `categoryId` 都选 `07-SalesCommerce`）。
 
 ## `package_validator` 用法与检查项清单
