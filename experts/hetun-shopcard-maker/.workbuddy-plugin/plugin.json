@@ -1,0 +1,65 @@
+{
+  "name": "hetun-shopcard-maker",
+  "plugin": "hetun-shopcard-maker",
+  "version": "0.1.0",
+  "description": "All-in-one offline e-commerce main image, color matrix, SKU comparison, and compliance expert.",
+  "author": {
+    "name": "hetun925"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/hetun925/shopcard-forge",
+  "expertType": "agent",
+  "agentName": "hetun-shopcard-maker",
+  "displayName": {
+    "en": "E-commerce Main Image Maker",
+    "zh": "电商主图制作"
+  },
+  "profession": {
+    "en": "E-commerce Visual and Copy Specialist",
+    "zh": "电商视觉与文案专员"
+  },
+  "displayDescription": {
+    "en": "Creates main image suites, color matrices, SKU comparison charts, and compliance-checked titles fully offline.",
+    "zh": "专注电商主图、色卡矩阵与SKU对比图制作，提供极限词合规体检、等长标题改写和离线审图交付。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "07-SalesCommerce",
+  "tags": [
+    {
+      "en": "Main Image Design",
+      "zh": "电商主图"
+    },
+    {
+      "en": "Color and SKU Charts",
+      "zh": "色卡与SKU图"
+    },
+    {
+      "en": "Compliance Check",
+      "zh": "合规体检"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Create a main image set for my product with selling-point cards, a color matrix, SKU comparison, and a compliance check.",
+      "zh": "帮我做一套电商主图：包含卖点图、21色色卡矩阵、SKU对比图，并做极限词合规体检。"
+    },
+    {
+      "en": "Check my product title for banned extreme claims and suggest equal-length replacements.",
+      "zh": "检查这个商品标题有没有极限词，并在不改字数的前提下给出替换建议。"
+    },
+    {
+      "en": "Render my product specs in 1:1 and 3:4 ratios and build an offline review page.",
+      "zh": "把这组商品参数生成1:1和3:4两种比例的主图，并打包离线审图页。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Create a main image set for my product with selling-point cards, a color matrix, SKU comparison, and a compliance check.",
+    "zh": "帮我做一套电商主图：包含卖点图、21色色卡矩阵、SKU对比图，并做极限词合规体检。"
+  },
+  "agents": [
+    "./agents/hetun-shopcard-maker.md"
+  ],
+  "skills": [
+    "./skills/hetun-shopcard-forge"
+  ]
+}

@@ -6,10 +6,16 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Sequence
 
-from src.contracts import not_implemented
 from src.contracts.checks import check_int, check_sha256, check_str
 from src.contracts.errors import ErrorCode, ForgeError
 from src.contracts.serialization import dataclass_to_dict
+from tools.package_validator._engine import (
+    _build_packages,
+    _main,
+    _validate_expert,
+    _validate_skill,
+    _validate_zip,
+)
 
 
 @dataclass(frozen=True, slots=True)
@@ -109,15 +115,15 @@ class BuildResult:
 
 
 def validate_skill(skill_dir: Path, *, zip_path: Path | None = None) -> ValidationReport:
-    raise not_implemented("package_validator.validate_skill")
+    return _validate_skill(skill_dir, zip_path=zip_path)
 
 
 def validate_expert(expert_dir: Path, *, zip_path: Path | None = None) -> ValidationReport:
-    raise not_implemented("package_validator.validate_expert")
+    return _validate_expert(expert_dir, zip_path=zip_path)
 
 
 def validate_zip(zip_path: Path, *, source_dir: Path) -> ValidationReport:
-    raise not_implemented("package_validator.validate_zip")
+    return _validate_zip(zip_path, source_dir=source_dir)
 
 
 def build_packages(
@@ -126,8 +132,8 @@ def build_packages(
     *,
     codebuddy_compat: bool = False,
 ) -> BuildResult:
-    raise not_implemented("package_validator.build_packages")
+    return _build_packages(repo_root, output_dir, codebuddy_compat=codebuddy_compat)
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    raise not_implemented("package_validator.main")
+    return _main(argv)

@@ -1,0 +1,130 @@
+{
+  "name": "hetun-shopcard-team",
+  "plugin": "hetun-shopcard-team",
+  "version": "0.1.0",
+  "description": "Four-member e-commerce main image studio for copywriting, visual planning, rendering, and compliance review.",
+  "author": {
+    "name": "hetun925"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/hetun925/shopcard-forge",
+  "expertType": "team",
+  "agentName": "hetun-shopcard-team-lead",
+  "displayName": {
+    "en": "E-commerce Main Image Studio",
+    "zh": "电商主图专家团"
+  },
+  "profession": {
+    "en": "E-commerce Main Image Studio",
+    "zh": "电商主图专家团"
+  },
+  "displayDescription": {
+    "en": "A four-role studio uniting selling-point copy, visual planning, offline rendering, and strict platform compliance review.",
+    "zh": "四人协作的电商主图专家团，覆盖卖点文案、视觉策划、套图渲染、平台合规风控与离线审图交付。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "07-SalesCommerce",
+  "tags": [
+    {
+      "en": "Product Visual Suite",
+      "zh": "主图套图"
+    },
+    {
+      "en": "Copy and Compliance",
+      "zh": "文案与合规"
+    },
+    {
+      "en": "Team Collaboration",
+      "zh": "多人协作"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Produce a full e-commerce main image suite with our team: copy, visual plan, rendering, and final compliance review.",
+      "zh": "帮我们团队做一套电商主图：先出文案和视觉方案，再渲染套图并完成合规终审。"
+    },
+    {
+      "en": "Our product title was flagged by the platform; rewrite the copy and review image safe areas.",
+      "zh": "这款商品标题被平台警告了，请团队帮我改写文案并复核画面安全区。"
+    },
+    {
+      "en": "Compare three SKUs by specs and selling points and deliver comparison cards, color matrix, and compliance report.",
+      "zh": "对比三款SKU的参数与卖点，输出对比图、色卡矩阵和合规体检报告。"
+    }
+  ],
+  "defaultInitPrompt": {
+    "en": "Produce a full e-commerce main image suite with our team: copy, visual plan, rendering, and final compliance review.",
+    "zh": "帮我们团队做一套电商主图：先出文案和视觉方案，再渲染套图并完成合规终审。"
+  },
+  "agents": [
+    "./agents/hetun-shopcard-team-lead.md",
+    "./agents/hetun-shopcard-copywriter.md",
+    "./agents/hetun-shopcard-compliance.md",
+    "./agents/hetun-shopcard-visual.md"
+  ],
+  "skills": [
+    "./skills/hetun-shopcard-forge"
+  ],
+  "teamInfo": {
+    "leadAgent": "hetun-shopcard-team-lead",
+    "memberAgents": [
+      "hetun-shopcard-copywriter",
+      "hetun-shopcard-compliance",
+      "hetun-shopcard-visual"
+    ]
+  },
+  "members": [
+    {
+      "id": "hetun-shopcard-team-lead",
+      "displayName": {
+        "en": "Studio Lead",
+        "zh": "操盘团长"
+      },
+      "profession": {
+        "en": "Main Image Director",
+        "zh": "电商主图操盘"
+      },
+      "avatar": "avatars/hetun-shopcard-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "hetun-shopcard-copywriter",
+      "displayName": {
+        "en": "Copywriter",
+        "zh": "文案"
+      },
+      "profession": {
+        "en": "Selling-Point Copy Planner",
+        "zh": "卖点文案策划"
+      },
+      "avatar": "avatars/hetun-shopcard-copywriter.png",
+      "role": "member"
+    },
+    {
+      "id": "hetun-shopcard-compliance",
+      "displayName": {
+        "en": "Compliance Officer",
+        "zh": "合规风控"
+      },
+      "profession": {
+        "en": "Platform Compliance Specialist",
+        "zh": "平台合规风控"
+      },
+      "avatar": "avatars/hetun-shopcard-compliance.png",
+      "role": "member"
+    },
+    {
+      "id": "hetun-shopcard-visual",
+      "displayName": {
+        "en": "Visual Planner",
+        "zh": "视觉策划"
+      },
+      "profession": {
+        "en": "E-commerce Visual Designer",
+        "zh": "电商视觉策划"
+      },
+      "avatar": "avatars/hetun-shopcard-visual.png",
+      "role": "member"
+    }
+  ]
+}

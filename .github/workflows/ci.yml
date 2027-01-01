@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.10", "3.12"]
+        include:
+          - os: ubuntu-latest
+            python-version: "3.13"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install Pillow only
+        shell: bash
+        run: python -m pip install --disable-pip-version-check "Pillow>=9.1"
+
+      - name: Check repository hygiene
+        shell: bash
+        run: python tools/check_repo_hygiene.py
+
+      - name: Run unit tests
+        shell: bash
+        run: python -m unittest discover -s tests -t . -v
+
+      - name: Verify byte-identical demo outputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m src.cli demo --out-dir "${{ runner.temp }}/demo-a"
+          python -m src.cli demo --out-dir "${{ runner.temp }}/demo-b"
+          python -c 'import hashlib, pathlib, sys; a = pathlib.Path(sys.argv[1]); b = pathlib.Path(sys.argv[2]); fa = {p.relative_to(a).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in a.rglob("*") if p.is_file()}; fb = {p.relative_to(b).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in b.rglob("*") if p.is_file()}; assert fa and fa == fb, "demo file sets or bytes differ"; assert any(k.endswith(".png") for k in fa), "no png in demo output"; assert any(k.endswith(".svg") for k in fa), "no svg in demo output"; assert "preview.html" in fa and "report.json" in fa, sorted(fa)' "${{ runner.temp }}/demo-a" "${{ runner.temp }}/demo-b"
+
+      - name: Build and validate deterministic packages
+        shell: bash
+        run: python -m tools.package_validator build --repo-root . --out-dir "${{ runner.temp }}/packages"
