@@ -54,6 +54,14 @@ class RepoHygieneTests(unittest.TestCase):
             payload = json.loads(buf.getvalue())
             self.assertFalse(payload["ok"])
 
+    def test_worktree_gitfile_dotgit_is_ignored(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            gitdir_pointer = "gitdir: " + "D:" + "/" + "repos" + "/" + "demo" + "/" + ".git" + "/" + "worktrees" + "/" + "wt\n"
+            (root / ".git").write_bytes(gitdir_pointer.encode("utf-8"))
+            (root / "module.py").write_bytes(b"VALUE = 1\n")
+            self.assertEqual(scan_repository(root), ())
+
     def test_clean_tree_returns_zero(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

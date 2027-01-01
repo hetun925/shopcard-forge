@@ -64,6 +64,10 @@ def _line_number(text: str, pos: int) -> int:
 
 def _is_skipped(path: Path, root: Path) -> bool:
     rel_parts = path.relative_to(root).parts
+    # In a git worktree, .git is a text gitfile pointing to the real gitdir;
+    # in a normal clone it is a directory. Never scan .git itself or its contents.
+    if ".git" in rel_parts:
+        return True
     for part in rel_parts[:-1]:
         if part in SKIP_DIR_NAMES or part.endswith(".egg-info"):
             return True
